@@ -1,5 +1,6 @@
 google.com, pub-2044053574416376, DIRECT, f08c47fec0942fa0
 inmobi.com, fa9da2247cff4b48a241d49cf6e613a5, DIRECT, 83e75a7ae333ca9d
+bigo.sg,9duxh7mpc9,DIRECT
 mintegral.com, 10003, RESELLER
 thunder-monetize.com, 3905806597, RESELLER
 blis.com, 33, RESELLER, 61453ae19a4b73f4
