@@ -1510,3 +1510,12 @@ pubnative.net, 1018531, RESELLER, d641df8625486a7b
 sharethrough.com, 4782, RESELLER, d53b998a7bd4ecd2
 sharethrough.com, 5407, RESELLER, 060d053dcf45cbf3
 genieesspv.jp, s39, RESELLER
+genieesspv.jp, s29, RESELLER
+triplelift.com, 14860, RESELLER, 6c33edb13117fd86
+themediagrid.com, 328HRE, RESELLER, 9fac4a4a87c2a44f
+richaudience.com, Qq0yB8YjBj, RESELLER
+vdo.ai, 20154, RESELLER
+e-planning.net, aaa40d23477b9b02, RESELLER, c1ba615865ed87b2
+improvedigital.com, 3101, RESELLER
+krushmedia.com, AJxF6R746a9M6CaTvK, RESELLER
+loopme.com,22655,reseller,6c8d5f95897a5a3b
